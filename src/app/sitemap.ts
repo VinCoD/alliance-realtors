@@ -1,0 +1,2 @@
+import type { MetadataRoute } from "next"; import { properties } from "@/data";
+export default function sitemap():MetadataRoute.Sitemap{const base="https://alliancerealtors.example";const pages=["","properties","buy","sell","about","agents","neighborhoods","journal","contact","privacy","terms"];return [...pages.map(p=>({url:`${base}/${p}`,lastModified:new Date()})),...properties.map(p=>({url:`${base}/properties/${p.slug}`,lastModified:new Date()}))]}
