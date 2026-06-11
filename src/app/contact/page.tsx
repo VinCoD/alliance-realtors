@@ -5,9 +5,9 @@ export default function Contact() {
   return (
     <>
       <PageHero
-        eyebrow="Contact Alliance"
+        eyebrow="Contact Test"
         title="Let's talk about your next move."
-        text="Share a little about what you have in mind. An Alliance advisor will be in touch shortly."
+        text="Share a little about what you have in mind. An Test advisor will be in touch shortly."
       />
       <section className="content contact-grid">
         <div>
@@ -25,7 +25,7 @@ export default function Contact() {
           <p>
             (555) 014-7821
             <br />
-            hello@alliancerealtors.com
+            hello@testrealtors.com
           </p>
         </div>
         <form className="contact-form">

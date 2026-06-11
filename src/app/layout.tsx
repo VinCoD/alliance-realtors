@@ -7,10 +7,10 @@ const serif = Cormorant_Garamond({ subsets:["latin"], variable:"--serif", weight
 const sans = Manrope({ subsets:["latin"], variable:"--sans" });
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://alliancerealtors.example"),
-  title: { default:"Alliance Realtors | Exceptional Homes. Trusted Guidance.", template:"%s | Alliance Realtors" },
-  description:"Alliance Realtors provides trusted local expertise for buyers and sellers of exceptional homes.",
-  openGraph:{ title:"Alliance Realtors", description:"Exceptional homes. Trusted guidance.", type:"website" }
+  metadataBase: new URL("https://testrealtors.example"),
+  title: { default:"Test Realtors | Exceptional Homes. Trusted Guidance.", template:"%s | Test Realtors" },
+  description:"Test Realtors provides trusted local expertise for buyers and sellers of exceptional homes.",
+  openGraph:{ title:"Test Realtors", description:"Exceptional homes. Trusted guidance.", type:"website" }
 };
 
 export default function RootLayout({children}:{children:React.ReactNode}) {
